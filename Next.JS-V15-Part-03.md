@@ -49,5 +49,13 @@ Dynamic Routes Image
 
 Catch-all routes are defined using three dots (...) inside square brackets. This is useful for handling routes with varying depths.
 
+### Example
+
+`pages/blog/[...comments].js`
+
+### Catch All Routes Image
+
+![image](https://github.com/user-attachments/assets/efd870ea-0355-4058-b098-88f6771ddf9a)
+
 
 Nested Dynamic Routes
