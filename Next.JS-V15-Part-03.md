@@ -58,4 +58,16 @@ Catch-all routes are defined using three dots (...) inside square brackets. This
 ![image](https://github.com/user-attachments/assets/efd870ea-0355-4058-b098-88f6771ddf9a)
 
 
-Nested Dynamic Routes
+## Nested Dynamic Routes
+
+You can combine nested routes and dynamic routes
+
+### Nested Dynamic Routes Example
+
+`pages/blog/[slug]/comments/[commentId].js → /blog/:slug/comments/:commentId`
+
+### Nested Dynamic Routes Image
+
+![image](https://github.com/user-attachments/assets/69f703d1-57da-465a-ae9c-7fe15ffb5483)
+
+
