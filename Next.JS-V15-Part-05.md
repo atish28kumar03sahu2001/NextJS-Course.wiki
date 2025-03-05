@@ -26,3 +26,6 @@ searchParams is an object that contains key-value pairs of the query parameters 
 
 ![image](https://github.com/user-attachments/assets/e5e68d7b-323f-40be-b151-f22e3818345c)
 
+## Custom 404 & Loading Page
+
+![image](https://github.com/user-attachments/assets/c2f30daf-51f4-4878-a33e-a4b304c8a91e)
