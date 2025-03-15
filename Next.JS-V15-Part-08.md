@@ -21,4 +21,10 @@
 
 ### Method 01 Using UseEffect Hook
 
+![image](https://github.com/user-attachments/assets/e308959f-7c89-41da-ade4-9456d49729a0)
+
 ### Method 02 Using SWR & useSWR Hook
+
+![image](https://github.com/user-attachments/assets/691a9e62-be57-4c20-8e7f-70c936390f8b)
+
+
